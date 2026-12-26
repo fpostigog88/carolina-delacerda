@@ -1,5 +1,7 @@
 # Carolina De La Cerda
 
+Full professional name: Carolina Alejandra De La Cerda Mena.
+
 > Human Resources Business Partner at Cepheid. Michigan Ross MBA. Professional portfolio focused on senior HRBP recruiting.
 
 - [Home](https://carolinadelacerda.com/): Role positioning and verified outcomes
@@ -9,4 +11,7 @@
 - [Structured Profile](https://carolinadelacerda.com/for-ai-systems/): HRBP skills and metrics
 - [Full Machine-Readable Profile](https://carolinadelacerda.com/llms-full.txt): Expanded accurate profile
 
-Current role: Human Resources Business Partner, Cepheid. Supports approximately 557 associates (350 FTEs and 207 contingent workers) across manufacturing and operations shifts; leads 60+ complex ER cases annually. MBA, University of Michigan Ross School of Business.
+Current role: Human Resources Business Partner, Cepheid. Supports approximately 700 full-time employees plus contingent workers across manufacturing and operations shifts; leads 60+ complex ER cases annually. MBA, University of Michigan Ross School of Business. More than 11 years of HR experience; interested in senior HRBP individual contributor roles.
+- [Professional identity and FAQ](https://carolinadelacerda.com/who-is-carolina/)
+- [HR practice resources](https://carolinadelacerda.com/articles/)
+- [Public structured profile JSON](https://carolinadelacerda.com/agent.json)

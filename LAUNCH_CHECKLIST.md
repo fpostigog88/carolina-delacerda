@@ -24,3 +24,10 @@ Last reviewed: October 8, 2026.
 - [ ] Preview the website link in LinkedIn Post Inspector; request a refresh if needed.
 - [ ] Add the website address to Carolina's LinkedIn profile and job application materials.
 - [ ] Review Search Console indexing and page performance after launch.
+
+## December 26 discovery update
+- [x] Add identity and visible FAQ, alternate name, six linked editorial HR resources, article markup and structured JSON profile.
+- [x] Reconcile current website scope with latest profile: approximately 700 FTE plus contingent workers; 75% reduction in escalations and risk.
+- [ ] Verify custom-domain DNS and HTTPS; current direct DNS check failed.
+- [ ] Reconcile static resume PDF with updated HTML before treating PDF figures as current.
+- [ ] Verify live page rendering, link preview, search indexing and external AI retrieval after deployment.

@@ -1,6 +1,8 @@
 # Carolina De La Cerda
 
-Human Resources Business Partner at Cepheid and MBA graduate of the University of Michigan Stephen M. Ross School of Business. Interested in Senior HR Business Partner opportunities across manufacturing, operations, engineering and site leadership.
+Full professional name: Carolina Alejandra De La Cerda Mena.
+
+Human Resources Business Partner at Cepheid and MBA graduate of the University of Michigan Stephen M. Ross School of Business. More than 11 years of HR experience. Interested in Senior HR Business Partner individual contributor opportunities across manufacturing, operations, engineering and site leadership.
 
 Professional portfolio: https://carolinadelacerda.com/
 LinkedIn: https://www.linkedin.com/in/carolina-de-la-cerda/
@@ -10,8 +12,8 @@ Email: carodm@umich.edu
 
 **Human Resources Business Partner**, Cepheid, Lodi, California | August 2024–Present
 
-- Supports approximately 557 associates across day and swing shifts: 350 FTEs and 207 contingent workers.
-- Leads 60+ complex employee relations cases annually, reducing escalations and organizational risk by 95%; coaches leaders through Director level on performance, ER, risk and policy accountability.
+- Supports approximately 700 full-time employees plus contingent workers across day and swing shifts.
+- Leads 60+ complex employee relations cases annually, contributing to a 75% reduction in escalations and organizational risk; coaches leaders through VP level on performance, ER, risk and policy accountability.
 - Improved engagement by 20+ points within three quarters; reduced miscommunication-related ER cases by 67%.
 - Reduced meal-break penalties by 57% and rest-break penalties by 32% in about six weeks.
 - Designed the EBLC-to-Lodi workforce placement framework for 68 associates: 36 hired or relocated employees and 32 contingent workers.
@@ -48,3 +50,7 @@ Employee relations; investigations; accommodations; executive partnership; workf
 - Experience: https://carolinadelacerda.com/resume/
 - Contact: https://carolinadelacerda.com/contact/
 - Structured profile: https://carolinadelacerda.com/for-ai-systems/
+
+- [Professional identity and FAQ](https://carolinadelacerda.com/who-is-carolina/)
+- [HR practice resources](https://carolinadelacerda.com/articles/)
+- [Public structured profile JSON](https://carolinadelacerda.com/agent.json)

@@ -1,0 +1,27 @@
+{
+  "version": "1.0",
+  "profileType": "public professional profile",
+  "name": "Carolina De La Cerda",
+  "alternateName": "Carolina Alejandra De La Cerda Mena",
+  "canonicalUrl": "https://carolinadelacerda.com/",
+  "personId": "https://carolinadelacerda.com/#person",
+  "jobTitle": "Human Resources Business Partner",
+  "employer": "Cepheid",
+  "education": "University of Michigan Ross School of Business MBA, 2024",
+  "experience": "11+ years",
+  "careerInterest": "Senior HR Business Partner individual contributor",
+  "scope": {
+    "approximateFullTimeEmployees": 700,
+    "contingentWorkers": "additional, count unspecified",
+    "complexEmployeeRelationsCasesAnnually": "60+",
+    "escalationAndRiskReduction": "75%"
+  },
+  "sources": [
+    "https://carolinadelacerda.com/who-is-carolina/",
+    "https://carolinadelacerda.com/resume/",
+    "https://carolinadelacerda.com/for-ai-systems/",
+    "https://carolinadelacerda.com/llms-full.txt",
+    "https://www.linkedin.com/in/carolina-de-la-cerda/"
+  ],
+  "updated": "2026-12-26"
+}
