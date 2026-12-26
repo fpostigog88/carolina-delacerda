@@ -2,10 +2,11 @@
 Last reviewed: October 8, 2026.
 
 ## Deployment and domain
-- [ ] Confirm the intended production host with Carolina/Felipe. This repository is currently configured for GitHub Pages, while the request mentions Cloudflare. Inspect the Cloudflare account and active project before migrating; do not attach the custom domain to a second project until the current production site is backed up and the owner is known.
-- [ ] Confirm the domain registrar and authoritative nameservers. Public resolvers currently return NXDOMAIN for `carolinadelacerda.com`; check registration/delegation before changing records.
-- [ ] After confirming the registrar and host, set only the required web DNS records. Preserve all mail MX, SPF, DKIM and DMARC records. Use the provider's current official instructions, not stale records from an earlier hosting setup.
-- [ ] Verify custom domain ownership in the selected hosting project and enable HTTPS only after DNS and certificate provisioning succeed.
+- [x] Restore public site access on GitHub Pages: `https://fpostigog88.github.io/carolina-delacerda/` (verified HTTP 200).
+- [ ] Clear the `client hold` status with the registrar. Current RDAP identifies IONOS SE and `NS1/2/3.LIVEDNS.CO.UK`; public DNS for apex and `www` currently returns NXDOMAIN. Exact hold reason is not visible from RDAP.
+- [ ] After the registrar clears the hold, confirm authoritative DNS and the intended production host with Carolina/Felipe. This repository was previously configured for GitHub Pages; Cloudflare credentials/project are not configured here. Do not attach the custom domain to a second project until the current production owner and rollback state are verified.
+- [ ] Configure only the required web DNS records for the selected host. Preserve all mail MX, SPF, DKIM and DMARC records.
+- [ ] Reattach `carolinadelacerda.com` in the selected hosting project and restore the repo CNAME only after DNS is active and verified.
 - [ ] Verify HTTPS for `/`, `/about/`, `/resume/`, `/contact/`, `/for-ai-systems/`, `/robots.txt`, `/sitemap.xml`, `/assets/carolina-headshot.webp`, and `/assets/social-preview.jpg`.
 - [ ] Verify an invalid path returns a styled HTTP 404, not a 200.
 - [ ] Verify `www` redirects to the canonical apex domain.

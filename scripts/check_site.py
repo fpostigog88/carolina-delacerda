@@ -122,7 +122,8 @@ except (OSError, ElementTree.ParseError) as exc:
     errors.append(f"Invalid sitemap: {exc}")
 if "Allow: /" not in (ROOT / "robots.txt").read_text(encoding="utf-8"):
     errors.append("Robots file missing allow rule")
-if (ROOT / "CNAME").read_text(encoding="utf-8").strip() != DOMAIN:
+custom_domain_file = ROOT / "CNAME"
+if custom_domain_file.exists() and custom_domain_file.read_text(encoding="utf-8").strip() != DOMAIN:
     errors.append("CNAME mismatch")
 
 for err in errors:
