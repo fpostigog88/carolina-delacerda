@@ -2,6 +2,7 @@
 """Validate site links, SEO metadata, structured data, and sitemap without third-party deps."""
 import json
 import sys
+from html import unescape
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlsplit, unquote
@@ -130,6 +131,48 @@ for rule in (
 ):
     if rule not in responsive_css:
         errors.append(f"Responsive CSS missing rule: {rule}")
+
+# Preserve LinkedIn's exact role titles across the complete experience and AI feed.
+linkedin_titles = (
+    "Human Resources Business Partner",
+    "Human Resources Development Program MBA Intern",
+    "HR MBA Intern",
+    "MBA Consultant",
+    "HR Business Partner – Employee Relations & Total Rewards",
+    "HR Business Partner – Operations & Labor Relations",
+    "HR Consultant – Employer Partnerships",
+    "HR Generalist & Program Manager",
+    "HR Program Manager – Training & Development",
+)
+resume_html = unescape((ROOT / "resume" / "index.html").read_text(encoding="utf-8"))
+home_html = unescape((ROOT / "index.html").read_text(encoding="utf-8"))
+ai_feed = (ROOT / "llms-full.txt").read_text(encoding="utf-8")
+for role_title in linkedin_titles:
+    if f"<h3>{role_title}</h3>" not in resume_html:
+        errors.append(f"Resume missing exact LinkedIn role title: {role_title}")
+    if role_title not in ai_feed:
+        errors.append(f"Full AI feed missing exact LinkedIn role title: {role_title}")
+for role_title in (
+    "Human Resources Business Partner",
+    "Human Resources Development Program MBA Intern",
+    "HR MBA Intern",
+    "HR Business Partner – Employee Relations & Total Rewards",
+    "HR Business Partner – Operations & Labor Relations",
+):
+    if f"<h3>{role_title}</h3>" not in home_html:
+        errors.append(f"Homepage missing selected exact LinkedIn role title: {role_title}")
+for file, doc in pages.items():
+    if file.name == "404.html":
+        continue
+    for source in doc.schemas:
+        try:
+            graph = json.loads(source).get("@graph", [])
+            people = [node for node in graph if node.get("@type") == "Person"]
+            if people and people[0].get("jobTitle") != "Human Resources Business Partner":
+                errors.append(f"{file.relative_to(ROOT)}: Schema.org current jobTitle is not the exact LinkedIn title")
+        except json.JSONDecodeError:
+            pass
+
 custom_domain_file = ROOT / "CNAME"
 if custom_domain_file.exists() and custom_domain_file.read_text(encoding="utf-8").strip() != DOMAIN:
     errors.append("CNAME mismatch")
