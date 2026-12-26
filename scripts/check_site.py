@@ -122,6 +122,14 @@ except (OSError, ElementTree.ParseError) as exc:
     errors.append(f"Invalid sitemap: {exc}")
 if "Allow: /" not in (ROOT / "robots.txt").read_text(encoding="utf-8"):
     errors.append("Robots file missing allow rule")
+responsive_css = (ROOT / "authority.css").read_text(encoding="utf-8")
+for rule in (
+    ".hero{grid-template-columns:minmax(0,1fr)",
+    ".hero>*{min-width:0}",
+    "@media(max-width:420px){.site-nav{display:grid;grid-template-columns:repeat(3,max-content)",
+):
+    if rule not in responsive_css:
+        errors.append(f"Responsive CSS missing rule: {rule}")
 custom_domain_file = ROOT / "CNAME"
 if custom_domain_file.exists() and custom_domain_file.read_text(encoding="utf-8").strip() != DOMAIN:
     errors.append("CNAME mismatch")
