@@ -35,3 +35,5 @@ a:focus-visible{outline:3px solid var(--rust);outline-offset:4px;border-radius:3
 /* Responsive refinements */
 @media(max-width:420px){.site-nav{flex-wrap:wrap;justify-content:flex-start;gap:7px 15px}.site-nav .nav-contact{margin-left:auto}.hero h1{overflow-wrap:normal}.contact-line a{font-size:clamp(1.25rem,5.1vw,1.5rem)}}
 @media print{.role li{color:#263544}.page-hero h1{font-size:29px}.dark-panel,.quote{display:none}.role-head{break-inside:avoid}}
+@page{size:letter;margin:.48in .52in}
+@media print{body{font-size:13px;line-height:1.45}.page-hero h1{font-size:27px;margin:7px 0 10px}.page-hero p{font-size:13px;margin:6px 0}.page-hero{padding:0 0 9px}.page-main{padding:10px 0}.resume-section{margin-bottom:12px}.resume-section>h2{font-size:26px;margin:6px 0 10px}.role{padding:7px 0}.role h3{font-size:14px}.role .company{font-size:11px}.role time{font-size:10px}.role ul{margin:6px 0 0;padding-left:16px}.role li{font-size:11px;line-height:1.45;margin:3px 0}.tags{gap:5px}.tags span{font-size:10px;padding:5px 7px}}
