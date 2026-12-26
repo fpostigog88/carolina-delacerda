@@ -29,5 +29,5 @@ Last reviewed: October 8, 2026.
 - [x] Add identity and visible FAQ, alternate name, six linked editorial HR resources, article markup and structured JSON profile.
 - [x] Reconcile current website scope with latest profile: approximately 700 FTE plus contingent workers; 75% reduction in escalations and risk.
 - [ ] Verify custom-domain DNS and HTTPS; current direct DNS check failed.
-- [ ] Replace or regenerate the standalone resume PDF to match the updated HTML; validate the new PDF after export.
+- [x] Replace standalone resume PDF with updated two-page export; both pages visually checked and uploaded PDF blob hash verified.
 - [ ] Verify live page rendering, link preview, search indexing and external AI retrieval after deployment.
