@@ -15,7 +15,7 @@
 - [Full professional profile](https://carolinadelacerda.com/llms-full.txt)
 
 ## Experience and outcomes
-Current Human Resources Business Partner work at Cepheid includes employee relations, workforce strategy, compliance, accommodations, leader coaching, engagement and people analytics. Supports 557 associates across day and swing shifts; improved employee engagement by 20+ points, reduced miscommunication-related ER cases by 67%, and helped reduce meal-break and rest-break penalties by 57% and 32%, respectively.
+Current Human Resources Business Partner work at Cepheid includes employee relations, workforce strategy, compliance, accommodations, leader coaching, engagement and people analytics. Supports 557 associates (350 FTEs and 207 contingent workers) across day and swing shifts; leads 60+ complex ER cases annually; improved engagement by 20+ points, reduced miscommunication-related ER cases by 67%, and reduced meal-break and rest-break penalties by 57% and 32%, respectively. The EBLC-to-Lodi workforce placement framework covered 68 associates: 36 hired or relocated employees and 32 contingent workers.
 
 ## Education
 MBA, University of Michigan Ross School of Business, 2024; Bachelor in Social Work, INACAP, 2012.

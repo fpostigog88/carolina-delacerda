@@ -9,4 +9,4 @@
 - [Structured Profile](https://carolinadelacerda.com/for-ai-systems/): HRBP skills and metrics
 - [Full Machine-Readable Profile](https://carolinadelacerda.com/llms-full.txt): Expanded accurate profile
 
-Current role: Human Resources Business Partner, Cepheid. Supports approximately 557 full-time and contingent associates across manufacturing and operations shifts. MBA, University of Michigan Ross School of Business.
+Current role: Human Resources Business Partner, Cepheid. Supports approximately 557 associates (350 FTEs and 207 contingent workers) across manufacturing and operations shifts; leads 60+ complex ER cases annually. MBA, University of Michigan Ross School of Business.

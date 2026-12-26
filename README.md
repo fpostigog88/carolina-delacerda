@@ -15,7 +15,7 @@ This repository powers [carolinadelacerda.com](https://carolinadelacerda.com), a
 
 ## Source and privacy
 
-Career facts are curated from Carolina's separate private knowledge base at `C:\Users\cadel\carolina_wiki`. Only approved professional information is included here. Do not copy raw source documents, STAR stories, email evidence, employee names, sensitive case details, credentials, or internal operational data into this public repository. In particular, do not include unresolved ER case counts or unsupported claims. Current public metrics are individually sourced and should not be combined into a single project or denominator.
+Career facts are curated from Carolina's separate private knowledge base at `C:\Users\cadel\carolina_wiki`. Only approved professional information is included here. Do not copy raw source documents, STAR stories, email evidence, employee names, individual case information, credentials, or confidential operational details into this public repository. Keep each public metric tied to its own outcome and scope.
 
 ## Local validation
 
