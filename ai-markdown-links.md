@@ -1,6 +1,6 @@
 # Carolina De La Cerda | Official Professional Links
 
-**Profession:** Human Resources Business Partner
+**Profession:** Human Resources Business Partner (HRBP)
 **Current company:** Cepheid
 **Career focus:** Senior HR Business Partner roles, manufacturing and operations
 **Email:** carodm@umich.edu
